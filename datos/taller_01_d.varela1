@@ -1,0 +1,13 @@
+tipo:diesel alto octanaje:20000:700.0
+tipo:diesel:16000:500.0
+tipo:corriente:12000:1000.0
+tipo:electrico:10000:1500.0
+surtidor:raul:diesel alto octanaje:0.0:diesel:0.0:corriente:0.0:electrico:0.0
+surtidor:miguel:diesel alto octanaje:0.0:diesel:0.0:corriente:0.0:electrico:0.0
+surtidor:raul:diesel alto octanaje:0.0:diesel:0.0:corriente:0.0:electrico:0.0
+surtidor:miguel:diesel alto octanaje:0.0:diesel:0.0:corriente:0.0:electrico:0.0
+empleado:raul:0
+empleado:hector:0
+empleado:miguel:0
+empleado:alejandro:0
+empleado:david:0
